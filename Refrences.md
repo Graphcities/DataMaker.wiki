@@ -1,0 +1,4 @@
+- https://mivik.blog.luogu.org/the-art-of-randomness
+- https://blog.csdn.net/qq_45721135/article/details/102472101
+- https://github.com/luogu-dev/cyaron
+- https://optmize-2.blog.luogu.org/How-to-use-Crayon
